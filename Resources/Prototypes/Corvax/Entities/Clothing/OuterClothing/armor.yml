@@ -30,9 +30,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/centurionheavyarmor.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/centurionheavyarmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -59,9 +56,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/paladinslayercent.rsi  # #Misfits Add - RSI extracted from Big-Iron DMI
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/paladinslayercent.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -86,9 +80,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/rangerhuntercent.rsi  # #Misfits Add - RSI extracted from Big-Iron DMI
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/rangerhuntercent.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -160,9 +151,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05 # made a little faster since its just worse than combat mk2, also fits the role of "small pack lead"
-    sprintModifier: 1.05
   - type: Armor
     modifiers:
       coefficients:
@@ -185,9 +173,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/deanprimearmorV2.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/deanprimearmorV2.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
   - type: Armor
     modifiers:
       coefficients:
@@ -208,9 +193,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/reconnaissancearmor.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/reconnaissancearmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.10
-    sprintModifier: 1.10
   - type: Armor
     modifiers:
       coefficients:
@@ -231,9 +213,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/lightreconnaissancearmor.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/lightreconnaissancearmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.15 #A little faster than the previous recon
-    sprintModifier: 1.15
   - type: Armor
     modifiers:
       coefficients:
@@ -254,9 +233,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/deanveteranarmorV2.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/deanveteranarmorV2.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05 #A little faster than the previous recon
-    sprintModifier: 1.05
   - type: Armor
     modifiers:
       coefficients:
@@ -277,9 +253,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/deanrecruitarmorV2.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.10
-    sprintModifier: 1.10 # the little ones can enjoy the game too.
   - type: Armor
     modifiers:
       coefficients:
@@ -300,9 +273,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/vexillariusarmor.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/vexillariusarmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05 # basically the same as veteran
-    sprintModifier: 1.05
   - type: Armor
     modifiers:
       coefficients:
@@ -323,9 +293,6 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/explorerarmor.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/explorerarmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.10
-    sprintModifier: 1.10
   - type: Armor
     modifiers:
       coefficients:
@@ -346,10 +313,7 @@
     sprite: Corvax/Clothing/OuterClothing/Armor/oratorarmor.rsi
   - type: Clothing
     sprite: Corvax/Clothing/OuterClothing/Armor/oratorarmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05 #A little faster than the previous recon
-    sprintModifier: 1.05
-  - type: Armor 
+  - type: Armor
     modifiers:
       coefficients:
         Blunt: 0.60
@@ -570,9 +534,6 @@
     priceMultiplier: 0.6
   - type: ExplosionResistance
     damageCoefficient: 0.7
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
 
 - type: entity
   parent: N14ClothingOuterBase
@@ -614,9 +575,6 @@
     sprite: _Misfits/Clothing/CaesarLegion/priestessarmor.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/priestessarmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
   - type: Armor
     modifiers:
       coefficients:
@@ -637,9 +595,6 @@
     sprite: _Misfits/Clothing/CaesarLegion/armoredrobes.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/armoredrobes.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.10
-    sprintModifier: 1.10
   - type: Armor
     modifiers:
       coefficients:

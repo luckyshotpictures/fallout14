@@ -341,9 +341,6 @@
     sprite: _Misfits/Clothing/OuterClothing/Armor/westernwayfarerarmor.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/OuterClothing/Armor/westernwayfarerarmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.15
-    sprintModifier: 1.15
   - type: Armor
     modifiers:
       coefficients:

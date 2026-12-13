@@ -142,7 +142,7 @@
       effects:
       - !type:SpecialStatBoostEffect
         enduranceBoost: 1
-        agilityBoost: 2
+        agilityBoost: 3
       - !type:AmbientDrugFlavorText
         cooldownId: RushingWaterAmbient
         cooldown: 55
@@ -154,14 +154,14 @@
         - rushing-water-5
         - rushing-water-6
         - rushing-water-7
-      - !type:MovespeedModifier
-        walkSpeedModifier: 1.10
-        sprintSpeedModifier: 1.10
+      #- !type:MovespeedModifier
+      #  walkSpeedModifier: 1.10
+      #  sprintSpeedModifier: 1.10
       - !type:HealthChange
         damage:
           groups:
-            Brute: -0.5
-            Burn: -0.5
+            Brute: -1.5
+            Burn: -1.5
       - !type:Jitter
       - !type:HealthChange #  OD: starts at 50u
         conditions:
@@ -475,7 +475,6 @@
       effects:
       - !type:SpecialStatBoostEffect
         enduranceBoost: 1
-        intelligenceBoost: -1
       - !type:AmbientDrugFlavorText
         cooldownId: GlowingBloodPackAmbient
         cooldown: 55
@@ -487,6 +486,8 @@
         - glowing-blood-pack-5
         - glowing-blood-pack-6
         - glowing-blood-pack-7
+      - !type:ModifyBloodLevel
+        amount: 4
       - !type:HealthChange
         damage:
           groups:
@@ -613,9 +614,9 @@
         key: Drowsiness
         time: 2
         type: Remove
-      - !type:MovespeedModifier
-        walkSpeedModifier: 1.05
-        sprintSpeedModifier: 1.05
+      #- !type:MovespeedModifier
+      #  walkSpeedModifier: 1.05
+      #  sprintSpeedModifier: 1.05
 
 - type: reagent
   id: SkeetoSpit
@@ -1077,9 +1078,9 @@
         - crank-5
         - crank-6
         - crank-7
-      - !type:MovespeedModifier
-        walkSpeedModifier: 1.15
-        sprintSpeedModifier: 1.15
+      #- !type:MovespeedModifier
+      #  walkSpeedModifier: 1.15
+      #  sprintSpeedModifier: 1.15
       - !type:SpecialStatBoostEffect
         perceptionBoost: -1
         charismaBoost: -2

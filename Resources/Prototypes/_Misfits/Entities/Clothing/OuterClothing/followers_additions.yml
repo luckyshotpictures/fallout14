@@ -20,6 +20,3 @@
         Heat: 0.75
   - type: ExplosionResistance
     damageCoefficient: 0.80
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05

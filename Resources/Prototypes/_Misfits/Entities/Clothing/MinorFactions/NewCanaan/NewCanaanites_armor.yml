@@ -54,9 +54,6 @@
         Heat: 0.9
   - type: ExplosionResistance
     damageCoefficient: 0.8
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
 
 # police vest | outer
 - type: entity

@@ -20,9 +20,6 @@
         Slash: 0.7
         Piercing: 0.7
         Heat: 0.6
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
 
 - type: entity
   parent: N14FalloutArmorBase
@@ -104,9 +101,6 @@
         Slash: 0.7
         Piercing: 0.7
         Heat: 0.6
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
 
 - type: entity
   parent: N14FalloutArmorBase

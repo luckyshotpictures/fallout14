@@ -56,8 +56,8 @@
   - type: ExplosionResistance
     damageCoefficient: 0.75
   - type: ClothingSpeedModifier
-    walkModifier: .8 # Forge-Change
-    sprintModifier: .8 # Forge-Change
+    walkModifier: 0.8 # Forge-Change
+    sprintModifier: 0.8 # Forge-Change
 
 - type: entity
   parent: [N14FalloutArmorBase, N14ClothingOuterBase]
@@ -867,9 +867,6 @@
         Piercing: 1.2
         Heat: 1.2
     priceMultiplier: 0
-  - type: ClothingSpeedModifier
-    walkModifier: 1.2
-    sprintModifier: 1.2
   - type: Reflect
     reflectProb: 0.2 # Forge-Change
     spread: 150
@@ -1009,9 +1006,6 @@
     sprite: _Nuclear14/Clothing/OuterClothing/Armor/falloutNCRvestcoatblack.rsi
   - type: Clothing
     sprite: _Nuclear14/Clothing/OuterClothing/Armor/falloutNCRvestcoatblack.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
   - type: Armor
     modifiers:
       coefficients:
@@ -1033,9 +1027,6 @@
     sprite: _Nuclear14/Clothing/OuterClothing/Armor/falloutNCRvestcoatblack.rsi
   - type: Clothing
     sprite: _Nuclear14/Clothing/OuterClothing/Armor/falloutNCRvestcoatblack.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.00
-    sprintModifier: 1.00
   - type: Armor
     modifiers:
       coefficients:
@@ -1310,9 +1301,6 @@
     priceMultiplier: 0.6
   - type: ExplosionResistance
     damageCoefficient: 0.7
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05
-    sprintModifier: 1.05
 
 #MARK: Veteran
 
@@ -1336,7 +1324,6 @@
     priceMultiplier: 0.6
   - type: ExplosionResistance
     damageCoefficient: 0.7
-  - type: ClothingSpeedModifier
 
 - type: entity
   parent: N14ClothingOuterRangerCoat
@@ -1660,9 +1647,6 @@
     priceMultiplier: 0.6
   - type: ExplosionResistance
     damageCoefficient: 0.8
-  - type: ClothingSpeedModifier # Forge-Change
-    walkModifier: 1.05 # consistency and yes I know we don't have bluprints of these
-    sprintModifier: 1.05
 
 # New Midwest BoS stuff after rework
 
@@ -2019,9 +2003,6 @@
     sprite: _Nuclear14/Clothing/OuterClothing/Armor/falloutchinesestealthsuit.rsi
   - type: ToggleableClothing
     clothingPrototype: N14ClothingHeadHatHelmetChineseStealthSuitHelmet
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -2075,6 +2056,3 @@
         Slash: 0.675
         Piercing: 0.775
         Heat: 0.825
-  - type: ClothingSpeedModifier
-    walkModifier: 1.0
-    sprintModifier: 1.0

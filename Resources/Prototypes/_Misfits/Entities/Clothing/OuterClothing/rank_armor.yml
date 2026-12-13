@@ -181,9 +181,6 @@
         Piercing: 0.60
         Heat: 0.60
     priceMultiplier: 0.7
-  - type: ClothingSpeedModifier
-    walkModifier: 1.00
-    sprintModifier: 1.00
   - type: ExplosionResistance
     damageCoefficient: 0.70
 
@@ -202,9 +199,6 @@
         Piercing: 0.55
         Heat: 0.55
     priceMultiplier: 0.7
-  - type: ClothingSpeedModifier
-    walkModifier: 1.00
-    sprintModifier: 1.00
   - type: ExplosionResistance
     damageCoefficient: 0.65
 

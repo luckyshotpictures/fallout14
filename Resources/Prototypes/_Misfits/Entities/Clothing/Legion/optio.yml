@@ -44,10 +44,7 @@
     sprite: _Misfits/Clothing/CaesarLegion/Optio/optioarmor.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/Optio/optioarmor.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1.05 #A little faster than the previous recon
-    sprintModifier: 1.05
-  - type: Armor 
+  - type: Armor
     modifiers:
       coefficients:
         Blunt: 0.60

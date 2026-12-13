@@ -9,9 +9,6 @@
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Cinder_Cohort.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Cinder_Cohort.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -63,9 +60,6 @@
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Salt_Column.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Salt_Column.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -115,9 +109,6 @@
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Unbroken.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Unbroken.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -167,9 +158,6 @@
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Warforged.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Warforged.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
@@ -219,9 +207,6 @@
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Warlord.rsi
   - type: Clothing
     sprite: _Misfits/Clothing/CaesarLegion/Centurion/Warlord.rsi
-  - type: ClothingSpeedModifier
-    walkModifier: 1
-    sprintModifier: 1
   - type: Armor
     modifiers:
       coefficients:
